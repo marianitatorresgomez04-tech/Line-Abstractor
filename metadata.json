@@ -1,0 +1,5 @@
+{
+  "name": "Line Abstractor",
+  "description": "An AI web app that transforms any uploaded image into an abstract black-and-white artwork made entirely of vertical lines.",
+  "requestFramePermissions": []
+}
