@@ -554,7 +554,16 @@ ${svgElements}
                 </div>
             </main>
              <footer className="w-full max-w-6xl text-center mt-8 py-4 border-t border-gray-800">
-                <p className="text-sm text-gray-500">built by MTG - AI</p>
+                <p className="text-sm text-gray-500">
+                    <a 
+                        href="https://www.linkedin.com/in/mariana-torres-gomez-a881692a2/" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="hover:text-gray-300 transition-colors"
+                    >
+                        Conoce más sobre mí
+                    </a>
+                </p>
             </footer>
         </div>
     );
